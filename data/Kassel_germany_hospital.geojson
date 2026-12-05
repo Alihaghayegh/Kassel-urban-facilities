@@ -1,0 +1,297 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-04T19:14:50Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "relation/3379849",
+      "properties": {
+        "@id": "relation/3379849",
+        "addr:city": "Kassel",
+        "addr:housenumber": "41-43",
+        "addr:postcode": "34125",
+        "addr:street": "Mönchebergstraße",
+        "alt_name": "Klinikum Kassel GmbH",
+        "amenity": "hospital",
+        "contact:email": "info@klinikum-kassel.de",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "hospital:level:DE": "3",
+        "name": "Klinikum Kassel",
+        "old_name": "Städtische Kliniken",
+        "operator": "Gesundheit Nordhessen Holding AG",
+        "phone": "+49 561 9800",
+        "type": "multipolygon",
+        "website": "https://www.gesundheit-nordhessen.de/klinikum-kassel",
+        "wikidata": "Q1377573",
+        "wikipedia": "de:Klinikum Kassel",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.5090224,
+          51.3278859
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/47994189",
+      "properties": {
+        "@id": "way/47994189",
+        "addr:city": "Kassel",
+        "addr:housenumber": "29",
+        "addr:postcode": "34121",
+        "addr:street": "Hansteinstraße",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Helios Kliniken Kassel",
+        "old_name": "DRK-Kliniken Nordhessen, Standort Wehlheiden",
+        "operator": "Helios Kliniken",
+        "operator:type": "private",
+        "operator:wikidata": "Q1254151",
+        "operator:wikipedia": "de:Helios Kliniken",
+        "phone": "+49 561 30860",
+        "toilets:wheelchair": "yes",
+        "website": "https://www.helios-gesundheit.de/kliniken/kassel",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.4546822,
+          51.3114072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/61671273",
+      "properties": {
+        "@id": "way/61671273",
+        "addr:city": "Kassel",
+        "addr:housenumber": "7",
+        "addr:street": "Weinbergstraße",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Elisabeth-Krankenhaus",
+        "operator": "Elisabeth-Krankenhaus gGmbH Kassel",
+        "phone": "+49 56172010",
+        "website": "https://www.elisabeth-krankenhaus-kassel.de/",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.4919159,
+          51.3099596
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/67713251",
+      "properties": {
+        "@id": "way/67713251",
+        "addr:city": "Kassel",
+        "addr:country": "DE",
+        "addr:housenumber": "34",
+        "addr:postcode": "34119",
+        "addr:street": "Herkulesstraße",
+        "alt_name": "Diakonie-Kliniken Kassel;Diakonissen-Krankenhaus",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "loc_name": "Diako",
+        "name": "Agaplesion Diakonie Kliniken Kassel",
+        "old_name": "Diakonie Gesundheitszentrum",
+        "source:position": "HiRes aerial imagery",
+        "website": "https://www.diako-kassel.de/",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.462728,
+          51.3141949
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/128253763",
+      "properties": {
+        "@id": "way/128253763",
+        "addr:city": "Kassel",
+        "addr:country": "DE",
+        "addr:housenumber": "156",
+        "addr:postcode": "34134",
+        "addr:street": "Dennhäuser Straße",
+        "amenity": "hospital",
+        "emergency": "no",
+        "healthcare": "hospital",
+        "healthcare:speciality": "psychiatry",
+        "name": "Ludwig-Noll-Krankenhaus",
+        "wikidata": "Q1874102",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.4887998,
+          51.2708906
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/130185941",
+      "properties": {
+        "@id": "way/130185941",
+        "addr:city": "Kassel",
+        "addr:country": "DE",
+        "addr:housenumber": "85",
+        "addr:postcode": "34127",
+        "addr:street": "Marburger Straße",
+        "amenity": "hospital",
+        "email": "info@marienkrankenhaus-kassel.de",
+        "emergency": "yes",
+        "fax": "+49 561 8073-4000",
+        "healthcare": "hospital",
+        "name": "Marienkrankenhaus Kassel",
+        "phone": "+49 561 8073-0",
+        "website": "https://marienkrankenhaus-kassel.de/",
+        "wheelchair": "yes",
+        "wikidata": "Q15507848",
+        "wikipedia": "de:Marienkrankenhaus Kassel",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.4806551,
+          51.3281855
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/181179633",
+      "properties": {
+        "@id": "way/181179633",
+        "addr:city": "Kassel",
+        "addr:country": "DE",
+        "addr:housenumber": "111",
+        "addr:postcode": "34119",
+        "addr:street": "Herkulesstraße",
+        "amenity": "hospital",
+        "emergency": "no",
+        "healthcare": "hospital",
+        "healthcare:speciality": "child_psychiatry",
+        "name": "Vitos Kinder- und Jugendklinik für psychische Gesundheit Kassel",
+        "note": "Wiedereröffnung des Neubaus 16. Oktober 2017, Ambulanzen ab 9.10.17",
+        "old_name": "Vitos Klinik für Kinder- und Jugendpsychiatrie",
+        "operator": "https://www.vitos.de/gesellschaften/vitos-kurhessen/einrichtungen/vitos-klinik-bad-wilhelmshoehe",
+        "phone": "+49 561 310060",
+        "source:position": "HiRes aerial imagery",
+        "website": "https://www.vitos.de/gesellschaften/vitos-kurhessen/einrichtungen/vitos-klinik-bad-wilhelmshoehe",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.4543549,
+          51.3136111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/252130263",
+      "properties": {
+        "@id": "way/252130263",
+        "addr:city": "Kassel",
+        "addr:housenumber": "1",
+        "addr:postcode": "34131",
+        "addr:street": "Wigandstraße",
+        "amenity": "hospital",
+        "check_date": "2026-04-05",
+        "emergency": "no",
+        "healthcare": "hospital",
+        "name": "Habichtswald-Klinik",
+        "operator": "Werner Wilhelm Wicker GmbH & Co. KG",
+        "website": "https://www.habichtswaldklinik.de/",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.4247465,
+          51.3135501
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/278179033",
+      "properties": {
+        "@id": "way/278179033",
+        "addr:city": "Kassel",
+        "addr:housenumber": "345",
+        "addr:postcode": "34131",
+        "addr:street": "Wilhelmshöher Allee",
+        "amenity": "hospital",
+        "healthcare:speciality": "orthopaedics;psychiatry",
+        "name": "Vitos Kliniken",
+        "operator": "Vitos GmbH",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.4302543,
+          51.3122745
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1287315338",
+      "properties": {
+        "@id": "way/1287315338",
+        "addr:city": "Kassel",
+        "addr:country": "DE",
+        "addr:housenumber": "16",
+        "addr:postcode": "34128",
+        "addr:street": "Klinikstraße",
+        "addr:suburb": "Harleshausen",
+        "amenity": "hospital",
+        "emergency": "no",
+        "healthcare": "hospital",
+        "name": "Paracelsus-Elena-Klinik",
+        "operator": "Paracelsus-Kliniken Deutschland GmbH & Co. KGaA",
+        "source": "bing",
+        "website": "https://www.paracelsus-kliniken.de/kassel.html",
+        "wheelchair": "limited",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.4226546,
+          51.3306329
+        ]
+      }
+    }
+  ]
+}

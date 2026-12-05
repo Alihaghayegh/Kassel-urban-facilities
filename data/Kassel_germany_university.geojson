@@ -1,0 +1,316 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-04T19:15:51Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "way/25502569",
+      "properties": {
+        "@id": "way/25502569",
+        "addr:city": "Kassel",
+        "addr:country": "DE",
+        "addr:housenumber": "13-15",
+        "addr:postcode": "34121",
+        "addr:street": "Menzelstraße",
+        "amenity": "university",
+        "image": "https://commons.wikimedia.org/wiki/File:Kunsthochschule_Kassel_2023-03-04_a.JPG",
+        "name": "Kunsthochschule Kassel",
+        "website": "https://www.kunsthochschule-kassel.de/",
+        "wheelchair": "limited",
+        "wikidata": "Q1792453",
+        "wikimedia_commons": "Category:Kunsthochschule Kassel",
+        "wikipedia": "de:Kunsthochschule Kassel",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.4888144,
+          51.3044966
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/26922673",
+      "properties": {
+        "@id": "way/26922673",
+        "addr:city": "Kassel",
+        "addr:housenumber": "71-73",
+        "addr:postcode": "34121",
+        "addr:street": "Wilhelmshöher Allee",
+        "alt_name": "Ingenieurschule",
+        "amenity": "university",
+        "internet_access": "yes",
+        "internet_access:fee": "customers",
+        "loc_name": "Ing-Schule",
+        "name": "Universität Kassel, Standort Wilhelmshöher Allee",
+        "name:fr": "Université de Cassel",
+        "source:position": "HiRes aerial imagery",
+        "website": "https://www.uni-kassel.de/uni/universitaet/kontakt-und-standorte/standort-wilhelmshoeher-allee/",
+        "wheelchair": "limited",
+        "wikidata": "Q833822",
+        "wikipedia": "de:Universität Kassel",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.4739939,
+          51.3111024
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/28720789",
+      "properties": {
+        "@id": "way/28720789",
+        "amenity": "university",
+        "check_date": "2025-02-26",
+        "name": "Universität Kassel, Heinrich-Plett-Straße",
+        "website": "https://www.uni-kassel.de",
+        "wikidata": "Q833822",
+        "wikipedia": "de:Universität Kassel",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.4500513,
+          51.2828323
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/41800186",
+      "properties": {
+        "@id": "way/41800186",
+        "addr:city": "Kassel",
+        "addr:postcode": "34109",
+        "amenity": "university",
+        "contact:bluesky": "unikassel.bsky.social",
+        "contact:facebook": "UniKassel",
+        "contact:instagram": "unikassel",
+        "contact:mastodon": "unikassel@wisskomm.social",
+        "email": "poststelle@uni-kassel.de",
+        "fax": "+49 561 804-2330",
+        "image": "https://www.uni-kassel.de/uni/index.php?eID=dumpFile&t=p&p=3004&token=7d9b795b5cc1fafa60d24d85de23d114ffcde198",
+        "internet_access": "wlan",
+        "internet_access:ssid": "eduroam",
+        "name": "Universität Kassel - Campus Holländischer Platz",
+        "operator": "Universität Kassel",
+        "phone": "+49 561 804-0",
+        "postal_code": "34109",
+        "source:position": "HiRes aerial Imagery",
+        "website": "https://www.uni-kassel.de/uni/",
+        "wikidata": "Q833822",
+        "wikipedia": "de:Universität Kassel",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.505321,
+          51.3233357
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/153574642",
+      "properties": {
+        "@id": "way/153574642",
+        "addr:city": "Kassel",
+        "addr:country": "DE",
+        "addr:housename": "CVJM-Hochschule",
+        "addr:housenumber": "40",
+        "addr:postcode": "34131",
+        "addr:street": "Hugo-Preuß-Straße",
+        "amenity": "university",
+        "building": "school",
+        "check_date": "2025-08-31",
+        "contact:website": "http://www.cvjm-hochschule.de",
+        "designation": "CVJM-Hochschule und CVJM-Kolleg",
+        "education": "university",
+        "isced:level": "3B",
+        "name": "CVJM-Hochschule",
+        "name:de": "CVJM-Hochschule",
+        "name:en": "YMCA University of Applied Scienes",
+        "ref": "9951",
+        "wikidata": "Q1024571",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.4143007,
+          51.3037149
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/157265921",
+      "properties": {
+        "@id": "way/157265921",
+        "addr:city": "Kassel",
+        "addr:country": "DE",
+        "addr:housename": "Forschungszentrum für Informationstechnik-Gestaltung",
+        "addr:housenumber": "1",
+        "addr:postcode": "34121",
+        "addr:street": "Pfannkuchstraße",
+        "amenity": "university",
+        "building": "university",
+        "name": "Wissenschaftliches Zentrum für Informationstechnik-Gestaltung",
+        "operator": "Universität Kassel",
+        "short_name": "ITeG",
+        "website": "https://www.uni-kassel.de/eecs/iteg/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.47862,
+          51.3111727
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/289913862",
+      "properties": {
+        "@id": "way/289913862",
+        "addr:city": "Kassel",
+        "addr:housenumber": "25",
+        "addr:postcode": "34121",
+        "addr:street": "Damaschkestraße",
+        "amenity": "university",
+        "building": "university",
+        "building:colour": "lime",
+        "building:levels": "2",
+        "check_date": "2025-01-26",
+        "name": "Institut für Sport und Sportwissenschaft",
+        "operator": "Universität Kassel",
+        "phone": "+49 561 8045232",
+        "roof:shape": "flat",
+        "wikidata": "Q101834680",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.4838551,
+          51.2973227
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/350648255",
+      "properties": {
+        "@id": "way/350648255",
+        "amenity": "university",
+        "check_date": "2026-03-20",
+        "name": "Universität Kassel - Villa Rühl",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.5095437,
+          51.3243929
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/675956163",
+      "properties": {
+        "@id": "node/675956163",
+        "addr:city": "Kassel",
+        "addr:housenumber": "7",
+        "addr:place": "Karlsplatz",
+        "addr:postcode": "34117",
+        "alt_name": "Musikakademie der Stadt Kassel \"Louis Spohr\"",
+        "amenity": "university",
+        "name": "Musikakademie",
+        "note": "Da hier verschiedene Bachelor erworben werden handelt es sich um eine university im Sinne des OSM Tagging Schema",
+        "phone": "+49 561 7874180",
+        "website": "https://www.musikakademie-kassel.de/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.4945447,
+          51.3115776
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1359313912",
+      "properties": {
+        "@id": "way/1359313912",
+        "amenity": "university",
+        "landuse": "education",
+        "operator": "Universität Kassel",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.4790877,
+          51.3112989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6040246909",
+      "properties": {
+        "@id": "node/6040246909",
+        "amenity": "university",
+        "check_date": "2025-08-17",
+        "contact:website": "https://www.uni-kassel.de/fb01/institute/psychologie/institut-fuer-psychologie-startseite.html",
+        "name": "Fachbereich Psychologie"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.5017825,
+          51.3234576
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13463773155",
+      "properties": {
+        "@id": "node/13463773155",
+        "addr:city": "Kassel",
+        "addr:housenumber": "2",
+        "addr:postcode": "34127",
+        "addr:street": "Henschelstraße",
+        "amenity": "university",
+        "education": "university",
+        "internet_access": "yes",
+        "internet_access:fee": "customers",
+        "name": "K10",
+        "opening_hours": "Mo-Fr 08:00-20:00",
+        "operator": "Universität Kassel / Servicecenter Lehre",
+        "operator:type": "public"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.5031017,
+          51.3218377
+        ]
+      }
+    }
+  ]
+}

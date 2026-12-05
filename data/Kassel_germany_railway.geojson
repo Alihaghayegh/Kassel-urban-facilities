@@ -1,0 +1,106 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-04T19:16:51Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "node/206670863",
+      "properties": {
+        "@id": "node/206670863",
+        "addr:city": "Kassel",
+        "addr:housenumber": "1",
+        "addr:postcode": "34117",
+        "addr:street": "Rainer-Dierichs-Platz",
+        "departures_board": "realtime",
+        "departures_board:speech_output": "no",
+        "name": "Kassel Hauptbahnhof",
+        "network": "Nordhessischer VerkehrsVerbund",
+        "network:guid": "DE-HE-NVV",
+        "network:short": "NVV",
+        "network:wikidata": "Q1998056",
+        "network:wikipedia": "de:Nordhessischer Verkehrsverbund",
+        "official_name": "Kassel Hbf",
+        "operator": "DB InfraGO AG",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "FK",
+        "railway:station_category": "2",
+        "ref:ibnr": "8000193",
+        "ref:station": "3124",
+        "start_date": "1856",
+        "train": "yes",
+        "tram": "yes",
+        "uic_name": "Kassel Hbf",
+        "uic_ref": "8005361",
+        "website": "https://www.bahnhof.de/kassel-hbf",
+        "wheelchair": "yes",
+        "wheelchair:description": "Bahnhof selbst ist barrierefrei, aber: hohe Bahnsteige und Privatbahnen fahren mit Niederflurfahrzeugen (zumindest Cantus aber haben meist Rampen im Zug) - kein Einsteige-Aussteigeservice der Bahn! KEINE HEBEBÜHNEN FÜR ZÜGE DER DEUTSCHEN BAHN!",
+        "wikidata": "Q463906",
+        "wikipedia": "de:Kassel Hauptbahnhof"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.4896007,
+          51.3183386
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/260716557",
+      "properties": {
+        "@id": "node/260716557",
+        "departures_board": "realtime",
+        "departures_board:speech_output": "no",
+        "loc_name": "Palast der Tausend Winde",
+        "name": "Kassel-Wilhelmshöhe",
+        "operator": "DB InfraGO AG",
+        "operator:wikidata": "Q122870674",
+        "public_transport": "station",
+        "railway": "station",
+        "railway:ref": "FKW",
+        "railway:station_category": "2",
+        "ref:ibnr": "8003200",
+        "ref:station": "3127",
+        "start_date": "1991",
+        "toilets:wheelchair": "yes",
+        "train": "yes",
+        "uic_ref": "8005365",
+        "website": "https://www.bahnhof.de/kassel-wilhelmshoehe",
+        "wheelchair": "yes",
+        "wikidata": "Q563272",
+        "wikimedia_commons": "Category:Bahnhof Kassel-Wilhelmshöhe",
+        "wikipedia": "de:Bahnhof_Kassel-Wilhelmshöhe"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.4477049,
+          51.3113881
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4975237739",
+      "properties": {
+        "@id": "node/4975237739",
+        "name": "Kassel-Wilhelmshöhe Hessencourier",
+        "note": "Ersatz für den ehemaligen Bahnhof Kassel-Wilhelmshöhe Süd (heute Cantus-Werk)",
+        "railway": "station",
+        "usage": "tourism",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.4503698,
+          51.3055565
+        ]
+      }
+    }
+  ]
+}
